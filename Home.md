@@ -1,5 +1,7 @@
 Welcome to the cmc4010.github.io wiki!
 
+This is my personal portfolio repository as well as a place for me to experiment with things.
+
 Every page should have:
 
 **CSS**
